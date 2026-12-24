@@ -1,0 +1,27 @@
+# Rebuilds the site and CV when you change something, and once a week for new repositories and broken links.
+name: Update portfolio
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install LaTeX
+        run: sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended cm-super
+      - name: Update and check
+        run: python3 portfolio.py update
+      - name: Save what changed
+        run: |
+          git config user.name "portfolio-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public
+          git diff --cached --quiet || (git commit -m "Update site and CV" && git push)

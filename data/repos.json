@@ -1,0 +1,4 @@
+[
+  {"name": "supplychain-copilot", "description": "Local AI-powered supply chain operations assistant combining structured analytics, document RAG, supplier verification, and deterministic business rules.", "html_url": "https://github.com/JaadiMalik/supplychain-copilot", "pushed_at": "2026-09-30T21:15:22Z", "fork": false, "archived": false},
+  {"name": "customer_behavior_analysis", "description": "Customer Behavior Data Analysis (BI, Python, PostgresSQL)", "html_url": "https://github.com/JaadiMalik/customer_behavior_analysis", "pushed_at": "2026-09-19T21:14:36Z", "fork": false, "archived": false}
+]

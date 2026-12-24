@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{title}}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{url}}">
+<meta name="theme-color" content="#1c2d24">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="{{url}}share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{icon}}">
+<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v={{version}}">
+<script src="map.js?v={{version}}" defer></script>
+<script src="repos.js?v={{version}}" defer></script>
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas class="routes" aria-hidden="true"></canvas>
+<button class="motion-toggle" type="button" aria-pressed="false">Pause map</button>
+<header><a class="name" href="#main">Jawad Hassan</a><nav aria-label="Main"><a href="#experience">Experience</a><a href="#projects">Projects</a><a class="talk" href="#contact">Contact</a></nav></header>
+<main id="main">
+
+<section class="hero">
+<h1>I find where operations lose time and money, then fix it.</h1>
+<div class="intro"><p>I’m an operations and logistics analyst in Islamabad, working remotely with a US ecommerce company. I’ve worked with operations across Asia, the GCC, Africa, Mexico and Brazil.</p>
+<div class="acts"><a class="btn" href="#experience">See my experience</a><a class="btn line" href="Jawad_Hassan_CV.pdf" download>Download CV</a></div></div>
+<div class="globe" aria-hidden="true"></div>
+</section>
+
+<section class="journey" id="experience" aria-labelledby="ex">
+<div class="stage" aria-hidden="true"></div>
+<div class="jobs"><h2 id="ex">Experience</h2><ol>{{jobs}}</ol></div>
+</section>
+
+<section class="solid projects" id="projects" aria-labelledby="pj"><div class="in">
+<h2 id="pj">Things I build on my own</h2>
+<div class="proj"><figure><img src="img/dashboard.webp" width="1385" height="755" loading="lazy" alt="Supply Chain Copilot dashboard with shipment, purchase order and stock figures"><figcaption>Working prototype with sample data</figcaption></figure>
+<div><h3>Supply Chain Copilot</h3><p>Ask a question in plain English, such as “Which open orders belong to suppliers with late-delivery penalties?” It checks the order data, reads the supplier contracts, and shows the evidence for its answer. It runs fully on a local machine.</p><p class="uses">Python, FastAPI, React, DuckDB, local AI models</p><a class="more" href="{{github}}/supplychain-copilot">View on GitHub</a></div></div>
+<ul id="repos" data-config="{{repo_config}}">{{repos}}</ul>
+</div></section>
+
+<section class="solid skills" aria-labelledby="sk"><div class="in">
+<div><h2 id="sk">What I work with</h2></div>
+<dl><div><dt>Reporting</dt><dd>Power BI, Advanced Excel, Power Query, Tableau, KPI design</dd></div><div><dt>Operations</dt><dd>Inventory analysis, logistics, process improvement, SOPs, vendor onboarding</dd></div><div><dt>Systems</dt><dd>Salesforce, with working knowledge of SQL, SAP and WMS</dd></div>
+<div><dt>Certificates</dt><dd class="certs"><a href="https://www.coursera.org/account/accomplishments/professional-cert/S0HEXCKCSAFT">Microsoft Business Analyst</a><a href="https://www.credly.com/badges/ebe2c7fc-2ba4-40f6-8ee1-54a277648861/public_url">Google IT Support</a><a href="https://www.coursera.org/account/accomplishments/verify/A9WL34U8BT2S">Six Sigma Yellow Belt</a></dd></div></dl>
+</div></section>
+
+<footer id="contact"><div class="in">
+<h2>Let’s talk.</h2>
+<p>About operations, supply chain or the data behind them.</p>
+<a class="mail" href="mailto:{{email}}">{{email}}</a>
+<div class="acts"><a class="btn" href="{{linkedin}}">LinkedIn</a><a class="btn line" href="Jawad_Hassan_CV.pdf" download>Download CV</a><a class="btn line" href="{{github}}">GitHub</a></div>
+<small>© {{year}} Jawad Hassan. The first version of this site was built on <a href="https://github.com/dayinji/sen-3d-resume">Sen’s open-source résumé</a>.</small>
+</div></footer>
+</main>
+</body>
+</html>

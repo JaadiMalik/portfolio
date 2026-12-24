@@ -1,0 +1,130 @@
+[
+  {
+    "region": "usa",
+    "company": "Spreetail",
+    "role": "Business Solutions Analyst, Inventory Quality and Fulfillment",
+    "dates": "Oct 2026 to present",
+    "place": "United States, remote",
+    "headline": "Making sure what the system says is what’s on the shelf, for a US ecommerce company that sells and ships for big brands.",
+    "points": [
+      "When a brand’s receipts, shipments and stock records don’t agree, I trace the cause and propose the fix.",
+      "I build the weekly reports for operations and brand clients, and find new ones worth having.",
+      "I work with the inventory quality and fulfillment teams on process fixes, and see the projects through."
+    ],
+    "cv": {
+      "role": "Business Solutions Analyst, ICQA & Fulfillment Operations",
+      "company": "Spreetail",
+      "dates": "Oct 2026 to Present",
+      "place": "United States (Remote)",
+      "points": [
+        "Trace mismatches between brand receipts, shipments and stock records and propose the fix, build the weekly operations and client reports, and work with inventory quality and fulfillment teams on process fixes."
+      ]
+    }
+  },
+  {
+    "region": "asia",
+    "company": "MexemAI",
+    "role": "Operations Analyst",
+    "dates": "Jan 2025 to present",
+    "place": "Islamabad, Pakistan",
+    "headline": "Gave leadership one set of figures they could trust.",
+    "points": [
+      "Built the Power BI dashboards from scratch for four business units. Leadership uses them for daily resourcing.",
+      "Found the manual steps behind the data errors and rebuilt them.",
+      "Cut the time it takes to produce reports by about a third."
+    ],
+    "cv": {
+      "role": "Operations Analyst",
+      "company": "MEXEMAI",
+      "dates": "Jan 2025 to Present",
+      "place": "Islamabad, Pakistan",
+      "points": [
+        "Designed the KPI dashboard infrastructure from scratch across 4 business units in Power BI -- leadership used it for daily resourcing decisions and utilization went up 15% within 90 days.",
+        "Found where manual data processes were generating errors and rebuilt them -- operational error rate dropped 18% and SLA compliance improved across all units.",
+        "Rebuilt the reporting cycle for a 250+ asset network -- cut report turnaround time by 35%, saving leadership 6 hours a week."
+      ]
+    }
+  },
+  {
+    "region": "gcc",
+    "company": "iMile Delivery",
+    "role": "Business Analyst, reporting to the Global Director",
+    "dates": "Jan to Aug 2024",
+    "place": "Dubai, UAE",
+    "headline": "Found where the delivery network was overspending, and brought the cost down.",
+    "points": [
+      "Mapped transport costs across the network and cut the waste without touching service levels.",
+      "Traced what was behind spikes in customer complaints and fixed the gaps in reporting.",
+      "Owned the weekly and monthly reports the C-suite used for decisions."
+    ],
+    "cv": {
+      "role": "Business Analyst (Reporting to Global Director)",
+      "company": "iMile Delivery",
+      "dates": "Jan 2024 to Aug 2024",
+      "place": "Dubai, UAE",
+      "points": [
+        "Dug into operations and customer service data across 3 regional zones handling 50,000+ daily shipments -- identified root causes of complaint spikes and fixed the reporting gaps. Complaint ratio fell 15%.",
+        "Owned the weekly and monthly exec reports. C-suite used them directly for operational and strategic decisions.",
+        "Redesigned compliance reporting for five operational teams handling 1,200+ cases a month -- resolution time dropped 48 hours and monthly resolution rate went up 20%.",
+        "Mapped the logistics network cost structure, identified overspend, and cut transportation costs 12% without touching service levels."
+      ]
+    }
+  },
+  {
+    "region": "africa",
+    "company": "Reload Logistics",
+    "role": "Business Data Analyst and Data Warehouse Controller",
+    "dates": "Mar 2022 to Dec 2023",
+    "place": "Dubai, UAE",
+    "headline": "Made a cross-border truck fleet visible, and cut border waits from a month to about two weeks.",
+    "points": [
+      "Built live tracking for thousands of trucks and reworked the clearance steps.",
+      "Moved inventory and orders into Salesforce, wrote the SOPs and cleaned up the stock records.",
+      "Redesigned how a new client in the DR Congo was brought on, and more than doubled its tonnage."
+    ],
+    "cv": {
+      "role": "Business Data Analyst & Data Warehouse Controller",
+      "company": "Reload Logistics DMCC",
+      "dates": "Mar 2022 to Dec 2023",
+      "place": "Dubai, UAE",
+      "points": [
+        "Implemented Salesforce as the central data warehouse -- inventory accuracy went from 85% to 98% and manual data-entry errors dropped 90%, directly supporting compliance and audit readiness.",
+        "Wrote SOPs and documentation for all logistics data processes in Salesforce, cleared a 1,000-document backlog, and set up dashboard user guides for operations leadership.",
+        "Built a live tracking system for 3,500 trucks -- reduced manual headcount needed by 86% and compressed border clearance from 30+ days to 10--15.",
+        "Sourced and onboarded 7 subcontractor partners, route utilization jumped 22% and coverage expanded to 90% of previously unserved zones.",
+        "Created a supplier escalation framework for delivery failures -- OTD rate went up 7%. Redesigned a DRC client intake process that grew tonnage 135% in two months.",
+        "Built a dispatch notification system with a team of 4 -- manual work fell by 70%."
+      ]
+    }
+  },
+  {
+    "region": "asia",
+    "company": "SR Company",
+    "role": "Process Excellence Officer",
+    "dates": "Jul 2019 to Dec 2021",
+    "place": "Gujrat, Pakistan",
+    "headline": "Chose the CRM, then got three departments using it.",
+    "points": [
+      "Compared the vendors and led the rollout across technology, business development and management.",
+      "Looked after the company’s main government and institutional accounts."
+    ],
+    "cv": {
+      "role": "Process Excellence Officer",
+      "company": "SR Company",
+      "dates": "Jul 2019 to Dec 2021",
+      "place": "Gujrat, Pakistan",
+      "points": [
+        "Ran the CRM vendor selection (3 options, led rollout across Tech, BD, Management) -- revenue grew 25% that year. Owned 10 government and military accounts worth around $4M annually."
+      ]
+    }
+  },
+  {
+    "region": "asia",
+    "company": "University of Gujrat",
+    "role": "Bachelor’s degree, Computer Science",
+    "dates": "",
+    "place": "Gujrat, Pakistan",
+    "headline": "",
+    "points": []
+  }
+]

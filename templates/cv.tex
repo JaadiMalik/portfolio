@@ -1,0 +1,59 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage{cmap}
+\input{glyphtounicode}\pdfgentounicode=1
+\usepackage[left=0.55in,right=0.55in,top=0.24in,bottom=0.42in,footskip=0.28in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage{setspace}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\usepackage{xcolor}
+\definecolor{primary}{HTML}{000000}
+\definecolor{secondary}{HTML}{555555}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+\setstretch{0.91}
+
+\titleformat{\section}{\normalfont\large\bfseries\color{primary}}{}{0em}{}[\vspace{-1pt}\color{secondary}\rule{\linewidth}{0.6pt}\vspace{1pt}]
+\titlespacing*{\section}{0pt}{4pt}{2pt}
+
+\newcommand{\jobheader}[4]{%
+  \vspace{7pt}%
+  \textbf{#2} \hfill \textbf{#3} \\[-2pt]
+  \textbf{\textit{#1}} \hfill \textit{#4}%
+  \vspace{1pt}%
+}
+
+\newcommand{\rolesep}{%
+  \par\vspace{3pt}%
+  \noindent\textcolor{secondary}{\dotfill}%
+  \par\vspace{0pt}%
+}
+
+\setlist[itemize]{nosep, leftmargin=1.1em, topsep=1pt}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\bfseries Jawad Hassan}\\[5pt]
+  \small Islamabad, Pakistan \;|\; \href{mailto:jawad.hassan95@outlook.com}{jawad.hassan95@outlook.com} \;|\; \href{https://linkedin.com/in/ijaadi}{linkedin.com/in/ijaadi}
+\end{center}
+\vspace{-6pt}
+
+\section*{Summary}
+{{summary}}
+
+\section*{Core Skills}
+{{skills}}
+
+\section*{Experience}
+
+{{jobs}}
+
+\section*{Education}
+\vspace{2pt}
+\textbf{University of Gujrat} \hfill Gujrat, Pakistan \\
+Bachelor's Degree, Computer Science
+
+\end{document}

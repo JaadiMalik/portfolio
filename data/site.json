@@ -1,0 +1,39 @@
+{
+  "name": "Jawad Hassan",
+  "title": "Jawad Hassan | Operations, logistics and data analyst",
+  "description": "Jawad Hassan is an operations and logistics analyst working remotely with a US ecommerce company, with experience across Asia, the GCC, Africa, Mexico and Brazil.",
+  "email": "jawad.hassan95@outlook.com",
+  "linkedin": "https://www.linkedin.com/in/ijaadi/",
+  "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c2d24'/%3E%3Cpath d='M14 44Q24 10 50 20' fill='none' stroke='%23dfedac' stroke-width='5' stroke-dasharray='1 9' stroke-linecap='round'/%3E%3Ccircle cx='14' cy='46' r='7' fill='%23dfedac'/%3E%3Ccircle cx='50' cy='20' r='7' fill='%23fff'/%3E%3C/svg%3E",
+  "knows": [
+    "Supply chain analytics",
+    "Inventory quality",
+    "Fulfillment operations",
+    "Logistics",
+    "Power BI",
+    "Advanced Excel",
+    "Salesforce"
+  ],
+  "url": "https://jaadimalik.netlify.app/",
+  "github": "JaadiMalik",
+  "featured": "supplychain-copilot",
+  "hide": [
+    "JaadiMalik",
+    "Manucon"
+  ],
+  "rename": {
+    "customer_behavior_analysis": {
+      "title": "Customer behavior analysis",
+      "text": "Customer records taken from raw file to Power BI dashboard, to see who buys, what they prefer and how discounts affect them."
+    }
+  },
+  "cv": {
+    "summary": "Operations and logistics analyst with 6+ years across Asia, the GCC, Africa, Mexico and Brazil. I've cut border clearance from 30+ days to 10-15 and lifted inventory accuracy from 85% to 98%.",
+    "skills": {
+      "Analysis and Reporting": "Power BI, Advanced Excel, Power Query, Tableau, KPI Design",
+      "Operations": "Inventory, Logistics, Process Improvement, SOPs, Vendor Onboarding",
+      "Systems": "Salesforce",
+      "Working knowledge": "SQL, SAP, WMS"
+    }
+  }
+}
