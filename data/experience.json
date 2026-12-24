@@ -19,7 +19,7 @@
       "place": "United States (Remote)",
       "points": [
         "Resolved discrepancies between stock adjustments and records with a database query, and built a new Power BI report with validated data, business logic and week start and end dates.",
-        "Trace mismatches in brand receipts, shipments and stock records, and propose process fixes with the inventory quality and fulfillment teams."
+        "Trace mismatches in brand receipts, shipments and stock records, and propose process fixes."
       ]
     }
   },
