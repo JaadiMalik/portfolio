@@ -19,7 +19,8 @@
   "featured": "supplychain-copilot",
   "hide": [
     "JaadiMalik",
-    "Manucon"
+    "Manucon",
+    "portfolio"
   ],
   "rename": {
     "customer_behavior_analysis": {

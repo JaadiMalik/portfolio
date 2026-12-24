@@ -24,5 +24,6 @@ No terminal? Open `data/experience.json` on github.com, click the pencil, edit a
 
 `points` is what the site shows. `cv` is what the CV shows. `region` moves the map: usa, asia, gcc, africa, mexico or brazil.
 
-## Connect Netlify (once)
-In Netlify open the jaadimalik project, then Project configuration > Build & deploy > Continuous deployment, link this repository and choose the `main` branch. The rest is in `netlify.toml`.
+## Netlify
+Linked to the `main` branch. A live deploy uses 15 credits, so Netlify only deploys when something in `public/` has changed.
+This repository has to stay public: on the free plan Netlify blocks automatic updates from a private one. Don't put anything private here.

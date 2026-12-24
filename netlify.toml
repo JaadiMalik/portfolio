@@ -1,6 +1,8 @@
 # The site in public/ is already built (by GitHub, see .github/workflows/update.yml), so Netlify only publishes it.
 [build]
   publish = "public"
+  # Each live deploy costs Netlify credits, so skip it when the finished site has not changed
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- public netlify.toml"
 
 [[headers]]
   for = "/fonts/*"
