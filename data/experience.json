@@ -7,8 +7,8 @@
     "place": "United States, remote",
     "headline": "Making sure what the system says is what’s on the shelf, for a US ecommerce company that sells and ships for big brands.",
     "points": [
-      "Published a Power BI report, checking the data, the business logic and the week start and end dates so every week is measured the same way.",
-      "Traced discrepancies between stock adjustments and the records behind them.",
+      "Stock adjustments didn’t match the records behind them. I resolved it with a database query and built a new Power BI report.",
+      "Checked the report’s data, business logic and week start and end dates, so every week is measured the same way.",
       "When a brand’s receipts, shipments and stock records don’t agree, I find the cause and propose the fix.",
       "I work with the inventory quality and fulfillment teams on process fixes, and see the projects through."
     ],
@@ -18,8 +18,8 @@
       "dates": "Oct 2026 to Present",
       "place": "United States (Remote)",
       "points": [
-        "Published a Power BI report, validating data accuracy, business logic and week start and end dates.",
-        "Trace discrepancies in adjustment variance, brand receipts, shipments and stock records, and propose process fixes with the inventory quality and fulfillment teams."
+        "Resolved discrepancies between stock adjustments and records with a database query, and built a new Power BI report with validated data, business logic and week start and end dates.",
+        "Trace mismatches in brand receipts, shipments and stock records, and propose process fixes with the inventory quality and fulfillment teams."
       ]
     }
   },
