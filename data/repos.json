@@ -1,5 +1,13 @@
 [
   {
+    "name": "portfolio",
+    "description": "Portfolio site and CV for Jawad Hassan, updated automatically",
+    "html_url": "https://github.com/JaadiMalik/portfolio",
+    "pushed_at": "2026-12-24T15:46:13Z",
+    "fork": false,
+    "archived": false
+  },
+  {
     "name": "JaadiMalik",
     "description": null,
     "html_url": "https://github.com/JaadiMalik/JaadiMalik",
