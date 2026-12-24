@@ -7,8 +7,9 @@
     "place": "United States, remote",
     "headline": "Making sure what the system says is what’s on the shelf, for a US ecommerce company that sells and ships for big brands.",
     "points": [
-      "When a brand’s receipts, shipments and stock records don’t agree, I trace the cause and propose the fix.",
-      "I build the weekly reports for operations and brand clients, and find new ones worth having.",
+      "Published a Power BI report, checking the data, the business logic and the week start and end dates so every week is measured the same way.",
+      "Traced discrepancies between stock adjustments and the records behind them.",
+      "When a brand’s receipts, shipments and stock records don’t agree, I find the cause and propose the fix.",
       "I work with the inventory quality and fulfillment teams on process fixes, and see the projects through."
     ],
     "cv": {
@@ -17,7 +18,8 @@
       "dates": "Oct 2026 to Present",
       "place": "United States (Remote)",
       "points": [
-        "Trace mismatches between brand receipts, shipments and stock records and propose the fix, build the weekly operations and client reports, and work with inventory quality and fulfillment teams on process fixes."
+        "Published a Power BI report, validating data accuracy, business logic and week start and end dates.",
+        "Trace discrepancies in adjustment variance, brand receipts, shipments and stock records, and propose process fixes with the inventory quality and fulfillment teams."
       ]
     }
   },
@@ -25,18 +27,18 @@
     "region": "asia",
     "company": "MexemAI",
     "role": "Operations Analyst",
-    "dates": "Jan 2025 to present",
+    "dates": "Jan 2025 to Oct 2026",
     "place": "Islamabad, Pakistan",
     "headline": "Gave leadership one set of figures they could trust.",
     "points": [
-      "Built the Power BI dashboards from scratch for four business units. Leadership uses them for daily resourcing.",
+      "Built the Power BI dashboards from scratch for four business units. Leadership used them for daily resourcing.",
       "Found the manual steps behind the data errors and rebuilt them.",
       "Cut the time it takes to produce reports by about a third."
     ],
     "cv": {
       "role": "Operations Analyst",
       "company": "MEXEMAI",
-      "dates": "Jan 2025 to Present",
+      "dates": "Jan 2025 to Oct 2026",
       "place": "Islamabad, Pakistan",
       "points": [
         "Designed the KPI dashboard infrastructure from scratch across 4 business units in Power BI -- leadership used it for daily resourcing decisions and utilization went up 15% within 90 days.",
