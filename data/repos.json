@@ -1,4 +1,34 @@
 [
-  {"name": "supplychain-copilot", "description": "Local AI-powered supply chain operations assistant combining structured analytics, document RAG, supplier verification, and deterministic business rules.", "html_url": "https://github.com/JaadiMalik/supplychain-copilot", "pushed_at": "2026-09-30T21:15:22Z", "fork": false, "archived": false},
-  {"name": "customer_behavior_analysis", "description": "Customer Behavior Data Analysis (BI, Python, PostgresSQL)", "html_url": "https://github.com/JaadiMalik/customer_behavior_analysis", "pushed_at": "2026-09-19T21:14:36Z", "fork": false, "archived": false}
+  {
+    "name": "JaadiMalik",
+    "description": null,
+    "html_url": "https://github.com/JaadiMalik/JaadiMalik",
+    "pushed_at": "2026-10-20T12:14:34Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "supplychain-copilot",
+    "description": "Local AI-powered supply chain operations assistant combining structured analytics, document RAG, supplier verification, and deterministic business rules.",
+    "html_url": "https://github.com/JaadiMalik/supplychain-copilot",
+    "pushed_at": "2026-09-30T21:15:22Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "customer_behavior_analysis",
+    "description": "Customer Behavior Data Analysis (BI, Python, PostgresSQL)",
+    "html_url": "https://github.com/JaadiMalik/customer_behavior_analysis",
+    "pushed_at": "2026-09-19T21:14:36Z",
+    "fork": false,
+    "archived": false
+  },
+  {
+    "name": "Manucon",
+    "description": "Code related to the Manucon glove controller project",
+    "html_url": "https://github.com/JaadiMalik/Manucon",
+    "pushed_at": "2014-08-18T04:31:35Z",
+    "fork": true,
+    "archived": false
+  }
 ]
