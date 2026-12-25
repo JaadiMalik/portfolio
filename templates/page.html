@@ -25,15 +25,15 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <canvas class="routes" aria-hidden="true"></canvas>
-<button class="motion-toggle" type="button" aria-pressed="false">Pause map</button>
 <header><a class="name" href="#main">Jawad Hassan</a><nav aria-label="Main"><a href="#experience">Experience</a><a href="#projects">Projects</a><a class="talk" href="#contact">Contact</a></nav></header>
 <main id="main">
 
 <section class="hero">
 <h1>I find where operations lose time and money, then fix it.</h1>
-<div class="intro"><p>I’m an operations and logistics analyst in Islamabad, working remotely with a US ecommerce company. I’ve worked with operations across Asia, the GCC, Africa, Mexico and Brazil.</p>
+<div class="intro"><p>I’m an analyst in Islamabad, working remotely with a US ecommerce company. My logistics work has covered Asia, the GCC, Africa, Mexico and Brazil. I also automate routine tasks with Power Automate, and AI agents are what I want to build next.</p>
 <div class="acts"><a class="btn" href="#experience">See my experience</a><a class="btn line" href="Jawad_Hassan_CV.pdf" download>Download CV</a></div></div>
 <div class="globe" aria-hidden="true"></div>
+<button class="motion-toggle" type="button" aria-pressed="false">Pause map</button>
 </section>
 
 <section class="journey" id="experience" aria-labelledby="ex">
@@ -43,20 +43,21 @@
 
 <section class="solid projects" id="projects" aria-labelledby="pj"><div class="in">
 <h2 id="pj">Things I build on my own</h2>
+<p class="next">A lot of operations work is comparing one file with another. I built this to see how much of it AI could do.</p>
 <div class="proj"><figure><img src="img/dashboard.webp" width="1385" height="755" loading="lazy" alt="Supply Chain Copilot dashboard with shipment, purchase order and stock figures"><figcaption>Working prototype with sample data</figcaption></figure>
-<div><h3>Supply Chain Copilot</h3><p>Ask a question in plain English, such as “Which open orders belong to suppliers with late-delivery penalties?” It checks the order data, reads the supplier contracts, and shows the evidence for its answer. It runs fully on a local machine.</p><p class="uses">Python, FastAPI, React, DuckDB, local AI models</p><a class="more" href="{{github}}/supplychain-copilot">View on GitHub</a></div></div>
+<div><h3>Supply Chain Copilot</h3><p>Ask it something like “Which open orders belong to suppliers with late-delivery penalties?” It looks up the orders, reads the contracts and shows you where the answer came from. Everything runs on your own computer.</p><p class="uses">Python, FastAPI, React, DuckDB, local AI models</p><a class="more" href="{{github}}/supplychain-copilot">View on GitHub</a></div></div>
 <ul id="repos" data-config="{{repo_config}}">{{repos}}</ul>
 </div></section>
 
 <section class="solid skills" aria-labelledby="sk"><div class="in">
 <div><h2 id="sk">What I work with</h2></div>
-<dl><div><dt>Reporting</dt><dd>Power BI, Advanced Excel, Power Query, Tableau, KPI design</dd></div><div><dt>Operations</dt><dd>Inventory analysis, logistics, process improvement, SOPs, vendor onboarding</dd></div><div><dt>Systems</dt><dd>Salesforce, with working knowledge of SQL, SAP and WMS</dd></div>
+<dl><div><dt>Reporting</dt><dd>Power BI, Advanced Excel, Power Query, Tableau, KPI design</dd></div><div><dt>Operations</dt><dd>Inventory analysis, logistics, process improvement, SOPs, vendor onboarding</dd></div><div><dt>Systems</dt><dd>Salesforce and Power Automate, with working knowledge of SQL, SAP and WMS</dd></div>
 <div><dt>Certificates</dt><dd class="certs"><a href="https://www.coursera.org/account/accomplishments/professional-cert/S0HEXCKCSAFT">Microsoft Business Analyst</a><a href="https://www.credly.com/badges/ebe2c7fc-2ba4-40f6-8ee1-54a277648861/public_url">Google IT Support</a><a href="https://www.coursera.org/account/accomplishments/verify/A9WL34U8BT2S">Six Sigma Yellow Belt</a></dd></div></dl>
 </div></section>
 
 <footer id="contact"><div class="in">
 <h2>Let’s talk.</h2>
-<p>About operations, supply chain or the data behind them.</p>
+<p>Supply chain, messy data, automation: I’m happy to talk about any of it.</p>
 <a class="mail" href="mailto:{{email}}">{{email}}</a>
 <div class="acts"><a class="btn" href="{{linkedin}}">LinkedIn</a><a class="btn line" href="Jawad_Hassan_CV.pdf" download>Download CV</a><a class="btn line" href="{{github}}">GitHub</a></div>
 <small>© {{year}} Jawad Hassan. The first version of this site was built on <a href="https://github.com/dayinji/sen-3d-resume">Sen’s open-source résumé</a>.</small>

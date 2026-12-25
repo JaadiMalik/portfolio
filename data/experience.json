@@ -5,12 +5,12 @@
     "role": "Business Solutions Analyst, Inventory Quality and Fulfillment",
     "dates": "Oct 2026 to present",
     "place": "United States, remote",
-    "headline": "Making sure what the system says is what’s on the shelf, for a US ecommerce company that sells and ships for big brands.",
+    "headline": "The company sells and ships for big brands online. I make sure the stock in the system is really on the shelf.",
     "points": [
-      "Stock adjustments didn’t match the records behind them. I resolved it with a database query and built a new Power BI report.",
-      "Checked the report’s data, business logic and week start and end dates, so every week is measured the same way.",
-      "When a brand’s receipts, shipments and stock records don’t agree, I find the cause and propose the fix.",
-      "I work with the inventory quality and fulfillment teams on process fixes, and see the projects through."
+      "Stock adjustments didn’t match their records. I sorted it out with a database query, then built a new Power BI report.",
+      "Checked its numbers, business logic and week dates, so one week compares fairly with the next.",
+      "When a brand’s receipts, shipments and inventory disagree, I find out why and suggest a fix.",
+      "I also work with the inventory quality and fulfillment teams on process changes, and stay with each one until it’s done."
     ],
     "cv": {
       "role": "Business Solutions Analyst, ICQA & Fulfillment Operations",
@@ -29,11 +29,11 @@
     "role": "Operations Analyst",
     "dates": "Jan 2025 to Oct 2026",
     "place": "Islamabad, Pakistan",
-    "headline": "Gave leadership one set of figures they could trust.",
+    "headline": "Four business units, and one set of figures leadership could trust.",
     "points": [
-      "Built the Power BI dashboards from scratch for four business units. Leadership used them for daily resourcing.",
-      "Found the manual steps behind the data errors and rebuilt them.",
-      "Cut the time it takes to produce reports by about a third."
+      "Built the Power BI dashboards from scratch. They were used every day to plan resourcing, and utilization went up 15% within 90 days.",
+      "Some manual steps kept causing data errors, so I rebuilt them. The operational error rate dropped 18%.",
+      "Made reporting 35% faster, which saved leadership 6 hours a week."
     ],
     "cv": {
       "role": "Operations Analyst",
@@ -55,9 +55,9 @@
     "place": "Dubai, UAE",
     "headline": "Found where the delivery network was overspending, and brought the cost down.",
     "points": [
-      "Mapped transport costs across the network and cut the waste without touching service levels.",
-      "Traced what was behind spikes in customer complaints and fixed the gaps in reporting.",
-      "Owned the weekly and monthly reports the C-suite used for decisions."
+      "Mapped transport spending and took 12% out of it without touching service levels.",
+      "Customer complaints kept spiking. I traced the causes and closed the gaps in reporting, and the complaint ratio fell 15%.",
+      "Owned the weekly and monthly reports the C-suite used to make decisions."
     ],
     "cv": {
       "role": "Business Analyst (Reporting to Global Director)",
@@ -78,11 +78,11 @@
     "role": "Business Data Analyst and Data Warehouse Controller",
     "dates": "Mar 2022 to Dec 2023",
     "place": "Dubai, UAE",
-    "headline": "Made a cross-border truck fleet visible, and cut border waits from a month to about two weeks.",
+    "headline": "Trucks used to wait a month at the border. After my changes it was about two weeks.",
     "points": [
-      "Built live tracking for thousands of trucks and reworked the clearance steps.",
-      "Moved inventory and orders into Salesforce, wrote the SOPs and cleaned up the stock records.",
-      "Redesigned how a new client in the DR Congo was brought on, and more than doubled its tonnage."
+      "Put 3,500 trucks on live tracking, which cut the manual headcount needed by 86%, and reworked the clearance steps.",
+      "Moved stock and orders into Salesforce, wrote the SOPs and cleaned up the records. Inventory accuracy rose from 85% to 98%.",
+      "Redesigned how a new client in the DR Congo was brought on. Their tonnage grew 135% in two months."
     ],
     "cv": {
       "role": "Business Data Analyst & Data Warehouse Controller",
@@ -107,8 +107,8 @@
     "place": "Gujrat, Pakistan",
     "headline": "Chose the CRM, then got three departments using it.",
     "points": [
-      "Compared the vendors and led the rollout across technology, business development and management.",
-      "Looked after the company’s main government and institutional accounts."
+      "Compared three vendors and led the rollout to technology, business development and management. Revenue grew 25% that year.",
+      "Looked after 10 government and institutional accounts, worth around $4M a year."
     ],
     "cv": {
       "role": "Process Excellence Officer",
